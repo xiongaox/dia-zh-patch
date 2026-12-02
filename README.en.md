@@ -1,9 +1,9 @@
 # Dia Simplified Chinese Patch
 
 An unofficial Simplified Chinese localization patch for Dia on Apple Silicon
-Macs. `v0.1.0-rc.2` is a pre-release; full WebUI coverage is verified only for
-Dia `1.41.1` (Build `84131`) on macOS 14+. Core mode has also been tested on
-Dia `1.44.1` (Build `85212`).
+Macs. `v0.2.0-rc.1` is a pre-release; full WebUI coverage is verified for
+Dia `1.41.1` (Build `84131`) and `1.59.0` (Build `91664`) on macOS 14+. Core
+mode has also been tested on Dia `1.44.1` (Build `85212`) and `1.58.2` (91529).
 
 The current source also fixes core-mode startup on Dia `1.58.2` (Build `91529`)
 and adds native UI translations. These changes are not in the published rc.2 ZIP.

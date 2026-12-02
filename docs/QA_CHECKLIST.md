@@ -2,6 +2,21 @@
 
 正式发布补丁前，必须在 Apple Silicon Mac 上完成全部检查。
 
+## Dia 1.59.0（91664）full 适配记录（2026-12-03）
+
+在官方 Dia `1.59.0 (91664)`、macOS 27.2.1、Apple M1 上：
+
+- `scripts/derive-webui-manifest.mjs` 从官方包推导清单：8 个 WebUI 根目录、
+  173 个文本文件、83 条规则、133 处命中；`--check` 与已有清单完全一致。
+- 统一词表 608 条、菜单白名单 195 条；`tests/run-tests.zsh` 全部通过。
+- 在 `Dia.app` 副本上以 `full` 模式 `apply` 成功；`codesign --verify --deep
+  --strict` 通过；`com.apple.developer.aps-environment` 已移除，保留
+  `disable-library-validation` 与 `allow-dyld-environment-variables`。
+- 只读 `audit` 判定 `full`，WebUI 补丁后 SHA-256 校验通过。
+- 打补丁后的副本以独立用户目录启动并稳定运行 20 秒，菜单动态库正常加载。
+- 仍不替代 macOS 多版本、干净用户、完整登录/同步、权限与排版验收矩阵，故保持
+  Pre-release。
+
 ## Dia 1.58.2（91529）core 修复验证（2026-11-25）
 
 后续发现：先前的安装/静态检查没有覆盖实际右键菜单使用，使用者报告浏览器无响应。
